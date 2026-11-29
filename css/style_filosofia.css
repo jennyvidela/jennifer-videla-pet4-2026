@@ -1,0 +1,267 @@
+.informacionPrincipal,.informacionSecundaria{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 40px;
+
+}
+
+.informacionPrincipal img, .informacionSecundaria img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 5%;
+}
+
+.informacionPrincipal h3, .informacionSecundaria h3{
+    font-size: 2em;
+    margin: 20px 0;
+}
+
+.informacionPrincipal p, .informacionSecundaria p{
+    font-size: 0.9em;
+    color: #6B7280;
+    margin-bottom: 20px;
+}
+
+.informacionContenido{
+    padding: 30px;
+}
+.informacionContenido span{
+    font-weight: 800;
+}
+
+/* iconos grid */
+
+.productosGridIconos{
+    margin-inline: auto;
+    width: 80%;
+}
+.productosGridIconos h2{
+    margin: 40px 0;
+}
+
+.productosPrincipalesGridIconos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    align-items: center;
+    gap: 1em;
+    margin-bottom: 3em;
+    border-radius: 20px;
+    align-items: stretch;
+}
+.productCardIconos{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    gap: 20px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 13px 2px #ccc;
+
+}
+.productCardIconos img{
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 10% ;
+}
+.productCardIconos p{
+    font-size: 0.9em;
+    color: #6B7280;
+    margin-top: 10px;
+}
+.buttonUno{
+    background-color: #6B8E4E;
+    border: none;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.buttonDos{
+    background-color: #FFD45C;
+    border: none;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+.buttonTres{
+    background-color: #FF7865;
+    border: none;
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
+.productoCaracteristicas{
+    display: grid;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+}
+.caracteristica {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    font-size: 0.7em;
+    border-bottom: 1px solid #e8e8ec;
+}
+
+.caracteristica span:first-child {
+    color: #737b8b;
+}
+
+.caracteristica span:last-child {
+    color: #292929;
+    text-align: right;
+}
+
+.icono{
+    background-color: #D5EF65;
+    width: calc(40px - 20px);
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.iconoDos{
+    background-color: #FFD45C;
+    width: calc(40px - 20px);
+    padding: 10px;
+    border-radius: 10px;
+}
+.iconoTres{
+    background-color: #FF7865;
+    width: calc(40px - 20px);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+summary {
+    list-style: none;
+    cursor: pointer;
+    list-style: none;
+    cursor: pointer;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #E7E5D8;
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    align-items: center;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+summary::before {
+    content: "➕ ";
+    display: inline-block;
+    margin-right: 6px;
+}
+
+/* selector de atributo */
+details[open] summary::before {
+    content: "➖ ";
+}
+
+details p{
+    margin-top: 10px;
+}
+
+.desplegableComplemento{
+    color: #6B7280;
+    font-weight: 300;
+}
+
+/* muestra */
+.descripcionDeProducto{
+    display: grid;
+    grid-template-columns: repeat(6, auto);
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.descripcionDeProducto ul li{
+    display: inline;
+}
+
+.descripcionDeProductoDetalle{
+    margin-inline: auto;
+    width: 80%;
+}
+
+.descripcionDeProductoDetalle h2{
+    margin: 20px 0;
+}
+.descripcionDeProductoDetalle p{
+    margin: 20px 0;
+}
+
+.descripcionDeProductoDetalle p{
+    margin: 20px 0;
+}
+
+.descripcionDeProductoDetalle ul{
+    margin: 20px 0;
+}
+
+
+
+
+
+/* responsive */
+
+@media only screen and (max-width: 1024px){
+    .informacionContenido {
+        padding: 0 30px;
+    }
+    .informacionPrincipal h3, .informacionSecundaria h3{
+        margin: 0 0 20px 0;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+    .productosPrincipalesGridIconos{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .informacionContenido {
+        padding: 0px;
+    }
+    .informacionPrincipal{
+        padding: 30px 30px 0 30px;
+    }
+    .informacionPrincipal h3{
+        margin: 0 0 20px 0;
+    }
+    .informacionPrincipal h3, .informacionSecundaria h3{
+        font-size: 1.5em;
+    }
+    .informacionPrincipal p, .informacionSecundaria p{
+        font-size: 0.8em;
+    }
+    .informacionContenido span {
+        font-weight: 600;
+        font-size: 0.8em;
+    }
+}
+
+@media only screen and (max-width: 460px){
+    .productosPrincipalesGridIconos {
+        grid-template-columns: auto;
+    }
+    .informacionPrincipal,.informacionSecundaria{
+        grid-template-columns: auto; 
+    }
+    .informacionContenido {
+        padding: 0;
+    }
+    .descripcionDeProducto{
+        grid-template-columns: auto;
+        padding: 20px;
+    }
+    .descripcionDeProducto ul li{
+        font-size: 0.8em;
+    }
+}
